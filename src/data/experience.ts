@@ -46,7 +46,7 @@ export const experience: ExperienceItem[] = [
     },
     {
         company: companies.VectorSoftware,
-        role: 'Automation QA Engineer',
+        role: 'Software Engineer',
         start: 'Aug 2021',
         end: 'Dec 2023',
         location: 'Hybrid',

@@ -163,7 +163,7 @@ export const projects: Project[] = [
         domains: ['maritime'],
         teamSize: 12,
         summary: 'The project was a distributed offshore system comprising multiple interrelated components that allowed consumers to control each element separately and view its coordinates on a world map. This allowed consumers to track vessels in real-time, predict emergencies, detect oil spills, manage ports, track personnel, monitor events on oil rigs, and monitor offshore wind.',
-        role: 'Automation QA Engineer',
+        role: 'Software Engineer',
         tech: ['.NET Core', 'SQL Server', 'NUnit3', 'RestSharp', 'Angular', 'Azure', 'elasticSearch', 'Fidler', 'Postman', 'Test Automation'],
         responsibilities: [
             'Developed automatic tests (Unit, E2E, Integration, UI)',
